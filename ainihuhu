@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lagu Untuk Awak ❤️</title>
+  <style>
+    body {
+      background-color: #121212;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      padding: 50px 20px;
+    }
+    img.cover {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    audio {
+      width: 100%;
+      max-width: 400px;
+      outline: none;
+    }
+    p {
+      margin-top: 10px;
+      color: #cccccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Untuk Awak ❤️</h1>
+    <img class="cover"
+      src="https://docs.google.com/uc?export=download&id=1SS8A1QycqYxjNCw6UfoZdvB3Yx3xkAYD"
+      alt="Gambar Cover" />
+    <p>Tekan play untuk dengar lagu</p>
+    <audio controls>
+      <source src="https://docs.google.com/uc?export=download&id=1SnIHOwyb0N9Ty4nbLyGQyYT0T0Kfx3Po" type="audio/mpeg" />
+      Browser awak tak sokong elemen audio.
+    </audio>
+  </div>
+</body>
+</html>
